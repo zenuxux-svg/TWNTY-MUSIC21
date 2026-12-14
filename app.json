@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "FIKKY MUSIC",
+    "slug": "fikky-music",
+    "scheme": "fikkymusic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      ["expo-document-picker", { "iCloudContainerEnvironment": "Production" }]
+    ],
+    "experiments": { "typedRoutes": true },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "id.fikky.music" },
+    "android": { "package": "id.fikky.music", "adaptiveIcon": { "backgroundColor": "#08090D" } },
+    "web": { "bundler": "metro", "name": "FIKKY MUSIC" }
+  }
+}
